@@ -1,1 +1,2 @@
 # Cybersec---Automated-Data-Capture
+## Este repositório será atualizado progressivamente com módulos de captura, análise e automação focados em ameaças desenvolvidas em Python. A estrutura inicial foi registrada para documentar o escopo do projeto, que evoluirá conforme o avanço dos estudos. Todo o desenvolvimento é fundamentado nos conhecimentos adquiridos ao concluir o Bootcamp Santander de Cibersegurança.
